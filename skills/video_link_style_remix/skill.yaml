@@ -1,0 +1,5 @@
+name: "video_link_style_remix"
+title: "链接视频风格提取与复刻"
+description: "用户粘贴抖音等视频链接并想模仿或复刻其风格时使用：只读打开链接，提取可复用的视频风格卡，叠加用户自己的改动与重点，生成新视频并抽帧验收；也适用于创作台里粘贴链接做视频生成、以及用画廊图作首帧或尾帧的流程。"
+category: "Creation"
+include_in_prompt: true
